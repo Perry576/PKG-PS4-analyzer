@@ -1,35 +1,18 @@
-# PKG-PS4-analyzer# PS4 PKG Analyzer
-
-Aplicación de escritorio para Windows que lee los metadatos de archivos
-PKG de PS4 y muestra si son juego, actualización o DLC, junto con su
-Title ID, versión y firmware requerido.
-
-## Características
-- Arrastrar y soltar archivos o carpetas
-- Detección de tipo: juego, actualización o DLC
-- Comparación con el firmware de tu consola
-- Aviso si falta el juego base de una actualización o DLC
-- Exportación a CSV
+# PS4 PKG Analyzer (WPF / .NET 8)
 
 ## Requisitos
 - Windows 10/11
-- .NET 8 SDK (solo si lo vas a compilar)
+- .NET 8 SDK  https://dotnet.microsoft.com/download/dotnet/8.0
+  (Visual Studio 2022 con la carga de trabajo "Desarrollo de escritorio con .NET" también sirve)
 
-## Compilar
-```
-dotnet run
-dotnet publish -c Release
-```
+## Ejecutar
+    dotnet run
 
-## Descarga
-El `.exe` listo para usar está en la sección **Releases**.
-Windows SmartScreen puede mostrar un aviso porque el programa no está
-firmado: pulsa "Más información" y luego "Ejecutar de todas formas".
+## Generar el .exe
+    dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true
 
-## Aviso
-Esta herramienta solo lee metadatos (cabecera y PARAM.SFO). No descifra
-ni modifica los archivos. No está afiliada a Sony Interactive
-Entertainment. PlayStation y PS4 son marcas de sus propietarios.
+El ejecutable queda en `bin\Release\net8.0-windows\win-x64\publish\PS4PkgAnalyzer.exe`.
+(Con `--self-contained true` no necesita tener .NET instalado, pero pesa más.)
 
-## Licencia
-MIT
+## Personalizar los créditos
+Edita `AppInfo.cs` (autor, contacto, año y lista de créditos).

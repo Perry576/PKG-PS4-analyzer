@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <ApplicationIcon>icono.ico</ApplicationIcon>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>PS4PkgAnalyzer</AssemblyName>
+    <RootNamespace>PS4PkgAnalyzer</RootNamespace>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+    <ItemGroup>
+  <Resource Include="icono.ico" />
+</ItemGroup>
+</Project>
