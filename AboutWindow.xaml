@@ -48,3 +48,4 @@
                 Margin="0,16,0,0" Width="120" Click="Close_Click"/>
     </Grid>
 </Window>
+"s"
