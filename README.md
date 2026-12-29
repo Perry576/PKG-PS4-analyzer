@@ -1,4 +1,5 @@
 # PS4 PKG Analyzer (WPF / .NET 8)
+esto es solo para compilar el programa
 
 ## Requisitos
 - Windows 10/11
@@ -13,6 +14,3 @@
 
 El ejecutable queda en `bin\Release\net8.0-windows\win-x64\publish\PS4PkgAnalyzer.exe`.
 (Con `--self-contained true` no necesita tener .NET instalado, pero pesa más.)
-
-## Personalizar los créditos
-Edita `AppInfo.cs` (autor, contacto, año y lista de créditos).
